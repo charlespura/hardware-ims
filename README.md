@@ -419,4 +419,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
+Built by [Charles Pura](https://charlespura.vercel.app) · [GitHub](https://github.com/charlespura)
