@@ -416,3 +416,7 @@ Ideas for future versions:
 ## License
 
 Released under the [MIT License](LICENSE).
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
